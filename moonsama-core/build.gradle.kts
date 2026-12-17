@@ -7,7 +7,7 @@ val paperApiVersion: String by rootProject
 
 dependencies {
     implementation(project(":portal-client"))
-    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
     compileOnly("io.papermc.paper:paper-api:$paperApiVersion")
     testImplementation("io.papermc.paper:paper-api:$paperApiVersion")
     // Gson ships with Paper at runtime; tests need it on the classpath explicitly.
